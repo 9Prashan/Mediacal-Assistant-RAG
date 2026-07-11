@@ -29,7 +29,7 @@ if password == ADMIN_PASSWORD:
 
     with st.sidebar:
 
-        st.title("Admin Panel")
+        st.title("Admin-Panel")
 
         uploads = st.file_uploader(
             "Upload PDFs",
