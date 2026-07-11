@@ -64,7 +64,7 @@ files = os.listdir("uploads")
 col1, col2 = st.columns([2,1])
 
 with col1:
-    st.title("🤖 Medical AI Assistant")
+    st.title(" Medical AI Assistant")
 
 
     st.markdown("""
