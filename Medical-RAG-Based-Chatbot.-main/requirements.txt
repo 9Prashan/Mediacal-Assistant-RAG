@@ -7,4 +7,3 @@ sentence-transformers
 faiss-cpu
 pypdf
 python-dotenv
-pandas
